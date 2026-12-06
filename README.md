@@ -18,3 +18,6 @@
 11-29 14:11:20.094  1047 10903 I vendor.qti.hardware.servicetracker@1.2-service: Activity state is changed to : 6
 11-29 14:11:20.094  1047 10903 I vendor.qti.hardware.servicetracker@1.2-service: Activity state is changed to : 6
 11-29 14:11:20.106  1117  1117 D SurfaceFlinger: Launcher Changed hasLauncher=0# Mobile-Proj-Test-2
+
+
+Could not obtain the lobby authentication nonce (TlsTimeoutException; sent 8 UDP packet(s), received 1 from 96.46.177.132:22025; first response: record version FEFD, epoch 0, content 22, handshake 3, 48 bytes, record length 35, message sequence 0, handshake length 23, fragment 0+23, server version FEFD, cookie 20; outbound: 1 ClientHello(s) without cookie, 6 with cookie)
