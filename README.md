@@ -21,3 +21,5 @@
 
 
 Could not obtain the lobby authentication nonce (TlsTimeoutException; sent 8 UDP packet(s), received 1 from 96.46.177.132:22025; first response: record version FEFD, epoch 0, content 22, handshake 3, 48 bytes, record length 35, message sequence 0, handshake length 23, fragment 0+23, server version FEFD, cookie 20; outbound: 1 ClientHello(s) without cookie, 6 with cookie)
+
+dawg... i just realized i left this public. this was supposed to be for me to quickly move logs from my phone to pc. this needs to be taken down lmao
