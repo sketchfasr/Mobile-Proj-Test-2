@@ -1,9 +1,3 @@
-Coming soon
-Maybe
-Probably
-Ok
-Soon
-Maybe?
-Yes
-+nt
-Balls
+60% ready
+
+
